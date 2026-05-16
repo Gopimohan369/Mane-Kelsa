@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Mane-Kelsa</string>
+    <string name="welcome">Welcome to Mane-Kelsa</string>
+    <string name="worker">Worker</string>
+    <string name="employer">Employer</string>
+    <string name="i_am_a">I am a...</string>
+    <string name="login">Login</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="send_otp">Send OTP</string>
+    <string name="save_profile">Save Profile</string>
+    <string name="full_name">Full Name</string>
+    <string name="skill">Skill</string>
+    <string name="locality">Locality</string>
+    <string name="daily_wage">Daily Wage</string>
+    <string name="available">Available</string>
+    <string name="busy">Busy</string>
+    <string name="call">Call</string>
+</resources>
