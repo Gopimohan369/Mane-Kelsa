@@ -114,10 +114,6 @@ Mane-Kelsa/
 ## 👤 Author
 
 **Gopimohan Mukherjee**
-- USN: 1AM22CS065
-- College: AMC Engineering College
-- Email: gopimohan1212@gmail.com
-
 ---
 
 ## 📄 License
